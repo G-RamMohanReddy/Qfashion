@@ -39,7 +39,6 @@ export default function App({ user, role, onAccount, onLogout, resumeCheckout })
         <div className="launch-copy"><p className="eyebrow">Q FASHION / THE NEIGHBOURHOOD EDIT</p><h1 id="hero-title">Good style.<br />Closer to <em>home.</em></h1><p>A fresh perspective on the shops around you.<br />Made for your everyday. Inspired by Guwahati.</p><div className="hero-actions"><a href="#collection" className="btn-primary">Explore the collection ↗</a><button className="btn-quiet" onClick={accountAction}>{user ? 'Open my account' : isFirebaseConfigured ? 'Join Q Fashion' : 'Account preview'} →</button></div><div className="launch-note"><span className="launch-dot" /> {checkoutPilot ? 'Test checkout for eligible items' : checkoutEnabled ? 'Check delivery in your bag' : 'Ordering coming soon'}</div></div>
         <figure className="launch-art">
           <img src="/qfashion-streetwear-hero.jpg" alt="A man and a woman wearing oversized tees, sportswear and caps" fetchPriority="high" />
-          <figcaption>AI-generated styling inspiration</figcaption>
         </figure>
       </section>
       <div className="values-strip"><span>LOCAL DISCOVERIES</span><span aria-hidden="true">✳</span><span>PERSONAL SUPPORT</span><span aria-hidden="true">✳</span><span>THOUGHTFUL DELIVERY</span></div>
